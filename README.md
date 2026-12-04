@@ -169,9 +169,9 @@ Current Operation:
 
 <p align="center">
   <img
-    src="https://github.com/Andipop0912/Andipop0912/blob/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/Andipop0912/Andipop0912/output/github-contribution-grid-snake-dark.svg"
     width="100%"
+    alt="GitHub Contribution Snake"
   />
 </p>
 
@@ -179,18 +179,18 @@ Current Operation:
 
 <!-- ================= GITHUB STATS ================= -->
 
-# 📊 THREAT INTELLIGENCE DASHBOARD
+<h2 align="center">📊 THREAT INTELLIGENCE DASHBOARD</h2>
 
 <p align="center">
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=Andipop0912&show_icons=true&theme=highcontrast&hide_border=true&title_color=ff0000&icon_color=ff0000"
+    src="https://github-stats-extended.vercel.app/api?username=Andipop0912&show_icons=true&theme=highcontrast&hide_border=true&title_color=ff0000&icon_color=ff0000"
     alt="GitHub Statistics"
   />
 
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andipop0912&layout=compact&theme=highcontrast&hide_border=true&title_color=ff0000"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Andipop0912&layout=compact&theme=highcontrast&hide_border=true&title_color=ff0000"
     alt="Top Programming Languages"
   />
 </p>
