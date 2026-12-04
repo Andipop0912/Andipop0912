@@ -37,27 +37,11 @@ Status    : Learning • Exploiting • Securing
 ```
 
 <p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=Andipop0912&label=PROFILE+VIEWS&color=ff0000&style=for-the-badge"
-    alt="Profile Views"
-  />
-
-  <img
-    src="https://img.shields.io/badge/THREAT_LEVEL-HIGH-red?style=for-the-badge&labelColor=000000"
-    alt="Threat Level"
-  />
-
-  <img
-    src="https://img.shields.io/badge/SYSTEM-ONLINE-green?style=for-the-badge&labelColor=000000"
-    alt="System Status"
-  />
-
-  <img
-    src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20HACKING-red?style=for-the-badge&labelColor=000000"
-    alt="Learning Status"
-  />
+  <img src="https://komarev.com/ghpvc/?username=Andipop0912&label=PROFILE+VIEWS&color=ff0000&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/THREAT_LEVEL-HIGH-red?style=for-the-badge&labelColor=000000" alt="Threat Level" />
+  <img src="https://img.shields.io/badge/SYSTEM-ONLINE-green?style=for-the-badge&labelColor=000000" alt="System Online" />
+  <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20HACKING-red?style=for-the-badge&labelColor=000000" alt="Learning Status" />
 </p>
-
 ---
 
 <!-- ================= MISSION BRIEF ================= -->
@@ -181,19 +165,24 @@ Current Operation:
 
 <h2 align="center">📊 THREAT INTELLIGENCE DASHBOARD</h2>
 
-<p align="center">
-  <img
-    height="180"
-    src="https://github-stats-extended.vercel.app/api?username=Andipop0912&show_icons=true&theme=highcontrast&hide_border=true&title_color=ff0000&icon_color=ff0000"
-    alt="GitHub Statistics"
-  />
-
-  <img
-    height="180"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Andipop0912&layout=compact&theme=highcontrast&hide_border=true&title_color=ff0000"
-    alt="Top Programming Languages"
-  />
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=Andipop0912&show_icons=true&theme=highcontrast&hide_border=true&title_color=ff0000&icon_color=ff0000"
+        alt="GitHub Statistics"
+        width="100%"
+      />
+    </td>
+    <td align="center" width="50%">
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=Andipop0912&layout=compact&theme=highcontrast&hide_border=true&title_color=ff0000"
+        alt="Top Programming Languages"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
 ---
 
